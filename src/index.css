@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-black: #050505;
+  --color-argentina-blue: #43A1D5;
+  --color-accent-gold: #C5A059;
+}
+
+body {
+  background-color: #050505;
+  color: #FFFFFF;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+body, a, button, * {
+  cursor: none !important;
+}
+
+/* Hide scrollbar completely for pure editorial feel */
+::-webkit-scrollbar {
+  display: none;
+}
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Typography styles */
+.text-stroke {
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.4);
+}
+
+.text-stroke-hover:hover {
+  color: white;
+  -webkit-text-stroke: 1px transparent;
+}
